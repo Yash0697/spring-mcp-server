@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "spring-mcp-server": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "C:\\Tutorials\\projects\\spring-mcp\\target\\spring-mcp-server.jar"
+      ]
+     }
+  }
+}
